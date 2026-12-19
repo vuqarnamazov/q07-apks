@@ -1,0 +1,100 @@
+{
+  "apps": [
+    {
+      "name": "Brave",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/Brave.apk"
+    },
+    {
+      "name": "DIL_AZ_RUS",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/DIL_AZ_RUS.apk"
+    },
+    {
+      "name": "DiAuto-elasi",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/DiAuto-elasi.apk"
+    },
+    {
+      "name": "DiPlay",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/DiPlay.apk"
+    },
+    {
+      "name": "HUD+",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/HUD%2B.apk"
+    },
+    {
+      "name": "Hava",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/Hava.apk"
+    },
+    {
+      "name": "Yandex.Music",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/Yandex.Music.apk"
+    },
+    {
+      "name": "apkpure",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/apkpure.apk"
+    },
+    {
+      "name": "diauto-0.3.12",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/diauto-0.3.12.apk"
+    },
+    {
+      "name": "ekran bolen",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/ekran.bolen.apk"
+    },
+    {
+      "name": "fast",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/fast.apk"
+    },
+    {
+      "name": "hava proqnozu",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/hava.proqnozu.apk"
+    },
+    {
+      "name": "kinopoisk",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/kinopoisk.apk"
+    },
+    {
+      "name": "localsend-1.17.0",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/localsend-1.17.0.apk"
+    },
+    {
+      "name": "microg-revanced-0.3.13.2.250932",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/microg-revanced-0.3.13.2.250932.apk"
+    },
+    {
+      "name": "qiyuan-fusion-0.4.8-Q07",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/qiyuan-fusion-0.4.8-Q07.apk"
+    },
+    {
+      "name": "qiyuan-rupor-2.1-Q07",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/qiyuan-rupor-2.1-Q07.apk"
+    },
+    {
+      "name": "qiyuan-weather-1.3.2-Q07-SDA1.8.0",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/qiyuan-weather-1.3.2-Q07-SDA1.8.0.apk"
+    },
+    {
+      "name": "screenright",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/screenright.apk"
+    },
+    {
+      "name": "waze-5.9.5-HUD",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/waze-5.9.5-HUD.apk"
+    },
+    {
+      "name": "yandex-keyboard-120.6",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/yandex-keyboard-120.6.apk"
+    },
+    {
+      "name": "yandex-navi-3.8.4-NewHUD",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/yandex-navi-3.8.4-NewHUD.apk"
+    },
+    {
+      "name": "youtube-revanced-20.40.45",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/youtube-revanced-20.40.45.apk"
+    },
+    {
+      "name": "ytmusic-revanced-8.40.54",
+      "url": "https://github.com/vuqarnamazov/q07-apks/releases/download/v1/ytmusic-revanced-8.40.54.apk"
+    }
+  ]
+}
